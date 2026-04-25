@@ -1,0 +1,16 @@
+[gd_resource type="Theme" format=3 uid="uid://byok7kq5i4lil"]
+
+[ext_resource type="FontFile" uid="uid://d0imhb0v82erw" path="res://assets/fonts/Perfect DOS VGA 437.ttf" id="1_ys6lp"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_q7a6v"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ys6lp"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_eg8fg"]
+
+[resource]
+default_font = ExtResource("1_ys6lp")
+default_font_size = 16
+LineEdit/styles/focus = SubResource("StyleBoxEmpty_q7a6v")
+LineEdit/styles/normal = SubResource("StyleBoxEmpty_ys6lp")
+LineEdit/styles/read_only = SubResource("StyleBoxEmpty_eg8fg")

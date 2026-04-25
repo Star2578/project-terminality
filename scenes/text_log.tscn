@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://dhobw3xefy1h6"]
+
+[ext_resource type="Theme" uid="uid://byok7kq5i4lil" path="res://assets/themes/terminal_theme.tres" id="1_trvle"]
+[ext_resource type="Script" uid="uid://fy4yvvewfn85" path="res://scripts/text_log.gd" id="2_tiesg"]
+
+[node name="TextLog" type="RichTextLabel" unique_id=619039126]
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_trvle")
+bbcode_enabled = true
+text = "Test Textsssssss"
+fit_content = true
+scroll_active = false
+script = ExtResource("2_tiesg")
